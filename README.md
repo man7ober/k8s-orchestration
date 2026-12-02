@@ -1,8 +1,6 @@
 ## Kubernetes Orchestration
 
-- CLUSTER = node + master
-- MINIKUBE / DOCKER DESKTOP = managing the virtual machines (cluster)
-- KUBECTL = command line tool to interact with k8s cluster
+![App Preview](app-preview.png)
 
 ### Features
 
